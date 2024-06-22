@@ -10,4 +10,4 @@ If you're not using DDEV, you can pass a Drush-style database URL to the `compos
 composer quick-start mysql://drupal:cookingWithGas@localhost/starshot
 ```
 
-If you don't pass a database URL, Starshot will try to install into a SQLite database (`web/db.sqlite`) if SQLite is available. If it's not, Drush will prompt you for database information.
+If you don't pass a database URL, Starshot will try to use a SQLite database (`web/db.sqlite`) if possible. If SQLite isn't available, Drush will prompt you for database information.
